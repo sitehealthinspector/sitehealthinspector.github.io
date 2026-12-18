@@ -1,17 +1,16 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <updates>
 
-    <!-- Joomla 4.4.x -->
     <update>
         <name>Site Health Inspector for Joomla</name>
-        <description>Site Health Inspector diagnostic, compatibility, and Joomla migration readiness scanner for Joomla.</description>
+        <description>Site Health Inspector diagnostic, compatibility, and Joomla 6 migration readiness scanner for Joomla.</description>
         <element>com_sitehealth</element>
         <type>component</type>
-        <version>0.9.40</version>
+        <version>0.9.43</version>
         <client>administrator</client>
 
         <downloads>
-            <downloadurl type="full" format="zip">ACTUAL_GITHUB_RELEASE_URL</downloadurl>
+            <downloadurl type="full" format="zip">https://github.com/sitehealthinspector/site-health-inspector/releases/download/v0.9.43/com_sitehealth-0.9.43.zip</downloadurl>
         </downloads>
 
         <infourl>https://sitehealthinspector.github.io/</infourl>
@@ -23,23 +22,22 @@
         <maintainer>Dinesh Vaidya</maintainer>
         <maintainerurl>https://sitehealthinspector.github.io/</maintainerurl>
 
-        <targetplatform name="joomla" version="4\.4"/>
+        <targetplatform name="joomla" version="4\.4" />
         <php_minimum>8.1</php_minimum>
 
-        <sha256>ACTUAL_SHA256</sha256>
+        <sha256>711b201fd56c08a28e7e9a17a50ddb11596de8b4a848f628e4e6f91e7962b9b5</sha256>
     </update>
 
-    <!-- Joomla 5.x -->
     <update>
         <name>Site Health Inspector for Joomla</name>
-        <description>Site Health Inspector diagnostic, compatibility, and Joomla migration readiness scanner for Joomla.</description>
+        <description>Site Health Inspector diagnostic, compatibility, and Joomla 6 migration readiness scanner for Joomla.</description>
         <element>com_sitehealth</element>
         <type>component</type>
-        <version>0.9.40</version>
+        <version>0.9.43</version>
         <client>administrator</client>
 
         <downloads>
-            <downloadurl type="full" format="zip">ACTUAL_GITHUB_RELEASE_URL</downloadurl>
+            <downloadurl type="full" format="zip">https://github.com/sitehealthinspector/site-health-inspector/releases/download/v0.9.43/com_sitehealth-0.9.43.zip</downloadurl>
         </downloads>
 
         <infourl>https://sitehealthinspector.github.io/</infourl>
@@ -51,23 +49,22 @@
         <maintainer>Dinesh Vaidya</maintainer>
         <maintainerurl>https://sitehealthinspector.github.io/</maintainerurl>
 
-        <targetplatform name="joomla" version="5\.[0-9]+"/>
+        <targetplatform name="joomla" version="5\.[0-9]+" />
         <php_minimum>8.1</php_minimum>
 
-        <sha256>ACTUAL_SHA256</sha256>
+        <sha256>711b201fd56c08a28e7e9a17a50ddb11596de8b4a848f628e4e6f91e7962b9b5</sha256>
     </update>
 
-    <!-- Joomla 6.x -->
     <update>
         <name>Site Health Inspector for Joomla</name>
-        <description>Site Health Inspector diagnostic, compatibility, and Joomla migration readiness scanner for Joomla.</description>
+        <description>Site Health Inspector diagnostic, compatibility, and Joomla 6 migration readiness scanner for Joomla.</description>
         <element>com_sitehealth</element>
         <type>component</type>
-        <version>0.9.40</version>
+        <version>0.9.43</version>
         <client>administrator</client>
 
         <downloads>
-            <downloadurl type="full" format="zip">ACTUAL_GITHUB_RELEASE_URL</downloadurl>
+            <downloadurl type="full" format="zip">https://github.com/sitehealthinspector/site-health-inspector/releases/download/v0.9.43/com_sitehealth-0.9.43.zip</downloadurl>
         </downloads>
 
         <infourl>https://sitehealthinspector.github.io/</infourl>
@@ -79,10 +76,10 @@
         <maintainer>Dinesh Vaidya</maintainer>
         <maintainerurl>https://sitehealthinspector.github.io/</maintainerurl>
 
-        <targetplatform name="joomla" version="6\.[0-9]+"/>
+        <targetplatform name="joomla" version="6\.[0-9]+" />
         <php_minimum>8.3</php_minimum>
 
-        <sha256>ACTUAL_SHA256</sha256>
+        <sha256>711b201fd56c08a28e7e9a17a50ddb11596de8b4a848f628e4e6f91e7962b9b5</sha256>
     </update>
 
 </updates>
